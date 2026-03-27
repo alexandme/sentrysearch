@@ -5,6 +5,9 @@ test_footage/
 sentrysearch.egg-info/
 clips_output/
 
+.fastembed_cache/
+docs/
+
 # Testing
 .pytest_cache/
 htmlcov/
